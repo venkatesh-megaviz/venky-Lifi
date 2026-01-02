@@ -97,14 +97,15 @@ topActionsRow:{
     gridTemplateColumns:'repeat(4, 1fr)',
     alignItems:'center',
     justifyContent:'center',
-    gap:'8px',
-    padding:'0 16px',
+    gap:'12px',
+    padding:'0 8px',
     marginTop:'28px',
     width:'100%',
     '& > *': {
       width:'100%',
-      maxWidth:'100%',
       minWidth:'0',
+      maxWidth:'100%',
+      boxSizing:'border-box',
     }
   }
 },
@@ -162,11 +163,15 @@ actionButton:{
     zIndex: 2,
   },
   [theme.breakpoints.down('sm')]:{
-    padding:'8px 2px',
+    padding:'8px 4px',
     fontSize:'8px',
     whiteSpace:'nowrap',
     overflow:'visible',
     textOverflow:'clip',
+    width:'100%',
+    minWidth:'0',
+    maxWidth:'100%',
+    boxSizing:'border-box',
     '& .MuiButton-startIcon': {
       marginRight: '2px !important',
       marginLeft: 0,
@@ -196,9 +201,11 @@ coinPill:{
   width:'100%',
   [theme.breakpoints.down('sm')]:{
     width:'100%',
-    padding:'6px 2px',
+    padding:'6px 4px',
     gap:2,
     minWidth:'0',
+    maxWidth:'100%',
+    boxSizing:'border-box',
   }
 },
 coinValue:{
@@ -225,6 +232,10 @@ coinWrapper:{
     marginTop:'-8px',
     marginLeft:0,
     marginRight:0,
+    width:'100%',
+    minWidth:'0',
+    maxWidth:'100%',
+    boxSizing:'border-box',
   }
 },
 coinLabel:{
@@ -246,9 +257,8 @@ wideAction:{
   minWidth:'210px',
   [theme.breakpoints.down('sm')]:{
     minWidth:'0',
-    flex:'1 1 auto',
-    maxWidth:'calc(30% - 3px)',
-    width:'calc(30% - 3px)',
+    width:'100%',
+    maxWidth:'100%',
   }
 },
 horizontalLine:{
