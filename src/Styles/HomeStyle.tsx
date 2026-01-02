@@ -98,7 +98,7 @@ topActionsRow:{
     alignItems:'center',
     justifyContent:'center',
     gap:'8px',
-    padding:'0 20px',
+    padding:'0 16px',
     marginTop:'28px',
     width:'100%',
     '& > *': {
