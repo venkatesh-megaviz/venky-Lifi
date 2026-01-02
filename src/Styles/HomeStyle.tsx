@@ -84,48 +84,27 @@ topActionsRow:{
   display:'flex',
   alignItems:'flex-end',
   justifyContent:'center',
-  gap:18,
+  gap:40,
   flexWrap:'nowrap',
   marginTop:12,
   width:'100%',
   padding:'0 20px',
+  '& > *:nth-child(1)': {
+    marginRight: '-20px', // Reduce gap between first 2 buttons
+  },
   [theme.breakpoints.down('sm')]:{
-    display:'flex',
-    flexDirection:'row',
+    display:'grid',
+    gridTemplateColumns:'repeat(4, 1fr)',
     alignItems:'center',
     justifyContent:'center',
-    gap:4,
-    flexWrap:'nowrap',
-    padding:'0 4px',
+    gap:'8px',
+    padding:'0 20px',
     marginTop:'28px',
     width:'100%',
-    '& > *:nth-child(1)': {
-      // PLAY button - decrease width
-      flex:'0 1 auto',
+    '& > *': {
+      width:'100%',
+      maxWidth:'100%',
       minWidth:'0',
-      maxWidth:'calc(20% - 3px)',
-      width:'calc(20% - 3px)',
-    },
-    '& > *:nth-child(2)': {
-      // SELECT AVATAR button - increase width
-      flex:'0 1 auto',
-      minWidth:'0',
-      maxWidth:'calc(30% - 3px)',
-      width:'calc(30% - 3px)',
-    },
-    '& > *:nth-child(3)': {
-      // LiFi COINS wrapper - less than LOGIN
-      flex:'0 1 auto',
-      minWidth:'0',
-      maxWidth:'calc(18% - 7px)',
-      width:'calc(18% - 7px)',
-    },
-    '& > *:nth-child(4)': {
-      // LOGIN button - more than LiFi COINS
-      flex:'0 1 auto',
-      minWidth:'0',
-      maxWidth:'calc(22% - 3px)',
-      width:'calc(22% - 3px)',
     }
   }
 },
@@ -143,8 +122,7 @@ actionButton:{
   position: "relative",
   overflow: "hidden",
   backgroundColor: "transparent !important",
-  background: "linear-gradient(135deg, rgba(21, 96, 130, 0.8) 0%, rgba(11, 40, 54, 0.8) 100%) !important",
-  backdropFilter: "blur(2px)",
+  background: "linear-gradient(135deg, rgba(21, 96, 130, 1) 0%, rgba(11, 40, 54, 1) 100%) !important",
   zIndex: 0,
   display:'flex',
   justifyContent:'center',
@@ -155,11 +133,11 @@ actionButton:{
   minWidth:'auto',
   '&.MuiButton-contained': {
     backgroundColor: 'transparent !important',
-    background: 'linear-gradient(135deg, rgba(21, 96, 130, 0.8) 0%, rgba(11, 40, 54, 0.8) 100%) !important',
+    background: 'linear-gradient(135deg, rgba(21, 96, 130, 1) 0%, rgba(11, 40, 54, 1) 100%) !important',
     boxShadow: 'none !important',
     '&:hover': {
       backgroundColor: 'transparent !important',
-      background: 'linear-gradient(135deg, rgba(21, 96, 130, 0.9) 0%, rgba(11, 40, 54, 0.9) 100%) !important',
+      background: 'linear-gradient(135deg, rgba(21, 96, 130, 1) 0%, rgba(11, 40, 54, 1) 100%) !important',
       boxShadow: 'none !important',
     },
   },
@@ -174,10 +152,10 @@ actionButton:{
     left: 0,
     width: "100%",
     height: "100%",
-    background: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%230f4c66' fill-opacity='0.6' d='M0,64L120,106.7C240,149,480,235,720,234.7C960,235,1200,149,1320,106.7L1440,64L1440,320L1320,320C1200,320,960,320,720,320C480,320,240,320,120,320L0,320Z'/%3E%3C/svg%3E") no-repeat bottom / cover`,
+    background: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%230f4c66' fill-opacity='1' d='M0,64L120,106.7C240,149,480,235,720,234.7C960,235,1200,149,1320,106.7L1440,64L1440,320L1320,320C1200,320,960,320,720,320C480,320,240,320,120,320L0,320Z'/%3E%3C/svg%3E") no-repeat bottom / cover`,
     zIndex: -1,
     borderRadius: "inherit",
-    opacity: 0.7,
+    opacity: 1,
   },
   "& span, & svg": {
     position: "relative",
@@ -239,10 +217,14 @@ coinWrapper:{
   alignItems:'center',
   gap:6,
   marginTop:0,
+  marginLeft:0,
+  marginRight:0,
   width:'auto',
   [theme.breakpoints.down('sm')]:{
     gap:2,
     marginTop:'-8px',
+    marginLeft:0,
+    marginRight:0,
   }
 },
 coinLabel:{
